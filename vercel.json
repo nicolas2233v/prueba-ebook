@@ -1,6 +1,0 @@
-{
-  "framework": null,
-  "installCommand": "echo 'No dependencies required'",
-  "buildCommand": "node build.mjs",
-  "outputDirectory": "dist"
-}
