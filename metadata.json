@@ -1,0 +1,6 @@
+{
+  "name": "barista. — Barista en Casa",
+  "description": "Guía digital de café de especialidad para preparar en casa. 106 páginas, 10 módulos principales, módulo adicional y material complementario.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
